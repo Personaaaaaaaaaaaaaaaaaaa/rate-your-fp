@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Rate Your Caretaker Fan Album</title>
+
+
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+
+
+<body>
+
+
+    <header>
+        <h1>RYCFA</h1>
+<nav> 
+    <a href="albums.html">Albums Of All Time</a>
+    <a href="releaseform.html">Add Release</a>
+</nav>
+
+<form id="search-form">
+    <input
+     type="search"
+     id="search-input"
+     placeholder="search...">
+    <button type="submit">Search</button>
+
+</form>
+
+
+
+<nav> 
+    <div id="user-menu">
+   
+</div>
+</nav>
+
+</header>
+
+<header class="desc-header">
+    <h3>Welcome to Rate Your Caretaker Fan Album! Here, you can discover, rate and document albums inspired by The Caretaker works</h3>
+</header>
+
+<section class="info-header">
+    <h4>Recently Added Albums:</h4>
+
+    <div id="albums-list">
+
+
+
+    </div>
+
+</section>
+
+<section id="album-list">
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+<script src="auth.js"></script>
+</body>

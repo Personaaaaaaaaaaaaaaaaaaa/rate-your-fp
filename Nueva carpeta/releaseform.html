@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Rate Your Caretaker Fan Album</title>
+
+
+    <link rel="stylesheet" href="style2.css">
+  
+
+</head>
+
+
+<body>
+
+
+    <header>
+        <h1>RYCFA</h1>
+
+<nav class="Home">
+    <a href="index.html">Home</a>
+</nav>
+
+<nav> 
+    <a href="albums.html">Albums Of All Time</a>
+</nav>
+
+
+<form>
+    <input type="search" placeholder="search...">
+    <button type="submit">Search</button>
+
+</form>
+
+<nav> 
+    <div id="user-menu"
+    <a href="signup.html">Sign Up</a>
+<a href="login.html">Log In</a>
+</div>
+</nav>
+
+</header>
+
+<section class="form">
+    <form id="album-form">
+        
+        <label for="title">Album Title:</label>
+        <input type="text" id="title" required>
+
+        <label for="artist">Artist:</label>
+        <input type="text" id="artist" required>
+
+        
+        <label for="year">Year:</label>
+        <input type="text" id="year" required>
+
+          <label for="album-link">Album Link:</label>
+        <input type="url" id="album-link" required>
+
+        <button type="submit">Add Album</button>
+    </form>
+
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+<script src="auth.js"></script>
+</body>

@@ -1,0 +1,94 @@
+body {
+    background-color: rgb(34, 75, 91);
+}
+
+h1 {  
+    color: rgb(255, 255, 255);
+     font-size: 18px;
+}
+
+h2 {
+    color: white;
+}
+
+a {
+    color: white;
+}
+
+a:hover {
+    color: lightgray;
+}
+
+header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 25px;
+    background-color: gray;
+    margin: 20px;
+    padding: 5px 100px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+header input {
+    background-color: rgb(167, 176, 202);
+}
+
+header button {
+    background-color: rgb(167, 176, 202);
+}
+
+h2 {
+   display: flex;
+   flex-direction: column;
+   gap: 100px;
+}
+
+.desc-header {
+    color: white;
+   padding-left: 50px;
+}
+
+.info-header {
+    background-color: transparent;
+    color: white;
+}
+
+#albums-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.album-card {
+    background-color: gray;
+    padding: 15px;
+    border-radius: 8px;
+    width: 220px;
+    margin-left: 30px;
+}
+
+.album-card img {
+   width: 220px;
+   height: 220px;
+   object-fit: cover;
+   display: block;
+}
+
+#album-details {
+    color: white;
+}
+
+.userdata {
+    color: white;
+}
+
+.username {
+    color: white;
+    gap: 40px
+}
