@@ -114,7 +114,8 @@ username.textContent = review.profiles.username;
 
 const rating = document.createElement("p");
 rating.textContent = review.rating + "/10";
-
+rating.classList.add("review-content")
+        
 const content = document.createElement("p");
 content.textContent = review.content ||"";
 
