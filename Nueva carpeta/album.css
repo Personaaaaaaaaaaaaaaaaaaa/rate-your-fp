@@ -74,6 +74,7 @@ h2 {
     box-sizing: border-box;
     overflow-wrap: anywhere;
     margin-left: 20px;
+    white-space: pre-wrap;
 }
 
 #reviews-list {
