@@ -86,6 +86,9 @@ h2 {
 .review-card p {
     white-space: normal;
     overflow-wrap: anywhere;
+}
+
+.review-content {
     white-space: pre-wrap;
 }
 
