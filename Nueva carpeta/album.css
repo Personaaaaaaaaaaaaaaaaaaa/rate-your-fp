@@ -86,6 +86,7 @@ h2 {
 .review-card p {
     white-space: normal;
     overflow-wrap: anywhere;
+    white-space: pre-wrap;
 }
 
 .album-card img {
